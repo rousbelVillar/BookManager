@@ -1,0 +1,46 @@
+# ---------- Credentials (never commit real passwords) ----------
+config/config.local.php
+config/config.php
+.env
+.env.*
+!.env.example
+
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ---------- Editors / IDEs ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- MySQL Workbench ----------
+*.mwb.bak
+*.mwb~
+*.sql.bak
+
+# ---------- Database dumps with real data ----------
+backups/
+*.sql.gz
+*.dump
+dump-*.sql
+
+# ---------- Logs and temp files ----------
+*.log
+error_log
+php_errors.log
+tmp/
+cache/
+
+# ---------- Dependencies (only if you add Composer) ----------
+/vendor/
+
+# ---------- Uploads / deployment ----------
+uploads/
+*.zip
+*.tar.gz
+.ftpquota
