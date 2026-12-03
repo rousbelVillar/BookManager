@@ -1,7 +1,7 @@
 </main>
 
-<footer class="bg-light border-top py-3 mt-auto">
-    <div class="container text-center text-muted small">
+<footer class="bg-light bg-gradient border-top py-3 mt-auto">
+    <div class="container text-white text-center text-muted small">
         &copy; <?= date('Y') ?> Gestión de Libros
     </div>
 </footer>

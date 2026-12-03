@@ -19,7 +19,7 @@ function navActive(string $needle, string $current): string
 </head>
 <body class="d-flex flex-column min-vh-100">
 
-<nav class="navbar navbar-expand-lg bg-primary bg-gradient">
+<nav class="navbar navbar-expand-lg" style="background-color:#005A9C">
     <div class="container">
         <a class="navbar-brand text-white" href="<?= $base ?>/index.php"> Gestión de Libros</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
