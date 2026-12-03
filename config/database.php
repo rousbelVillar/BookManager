@@ -1,7 +1,6 @@
 <?php
-declare(strict_types=1);
 
-class Database
+class DBGestionLibreria
 {
     private ?PDO $conn = null;
 
@@ -37,5 +36,19 @@ class Database
         }
 
         return $this->conn;
+    }
+
+    public function getTiendas() {
+        $resultado = $this->getConnection()
+                            ->query("SELECT * FROM tiendas")
+                            ->fetchAll();
+        return $resultado;
+    }
+
+    public function getTitulos(){
+           $resultado = $this->getConnection()
+                            ->query("SELECT * FROM titulos")
+                            ->fetchAll();
+        return $resultado;     
     }
 }
