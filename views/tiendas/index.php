@@ -1,6 +1,5 @@
 <?php
 require_once __DIR__ . '/../../config/database.php';
-
 $db = new DBGestionLibreria();
 $tiendas = $db->getTiendas();
 $pageTitle = 'Tiendas';
@@ -35,7 +34,7 @@ require_once __DIR__ . '/../../includes/header.php';
                     <?php foreach ($tiendas as $t): ?>
                         <tr>
                             <td><span class="text-decoration-underline" style="color:#005A9C"><?= $t['id_tienda'] ?></span></td>
-                            <td class="fw-semibold"><?= $t['nombre_tienda'] ?></td>
+                            <td><?= $t['nombre_tienda'] ?></td>
                             <td><?= $t['direcc_tienda'] ?></td>
                             <td><?= $t['ciudad'] ?></td>
                             <td><?= $t['estado'] ?></td>
