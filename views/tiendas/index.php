@@ -33,8 +33,7 @@ require_once __DIR__ . '/../../includes/header.php';
                 <tbody>
                     <?php foreach ($tiendas as $t): ?>
                         <tr>
-                            <td><span class="text-decoration-underline" style="color:#005A9C"><?= $t['id_tienda'] ?></span></td>
-                            <td><?= $t['nombre_tienda'] ?></td>
+                            <td><a href="editar.php?id=<?= urlencode($t['id_tienda']) ?>" style="color:#005A9C"><?= htmlspecialchars($t['id_tienda']) ?></a></td>                            <td><?= $t['nombre_tienda'] ?></td>
                             <td><?= $t['direcc_tienda'] ?></td>
                             <td><?= $t['ciudad'] ?></td>
                             <td><?= $t['estado'] ?></td>
