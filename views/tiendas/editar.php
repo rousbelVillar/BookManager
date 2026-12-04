@@ -4,7 +4,6 @@ require_once __DIR__ . '/../../models/Tienda.php';
 $modelo = new Tienda();
 $tienda = $modelo->find($_GET['id'] ?? '');
 if (!$tienda) { header('Location: index.php'); exit; }
-
 $modo    = 'editar';
 $errores = [];
 

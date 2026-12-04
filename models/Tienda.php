@@ -1,11 +1,6 @@
 <?php
 require_once __DIR__ . '/../config/database.php';
 
-// Lives here because header.php is yours and has no e(); the form needs it
-if (!function_exists('e')) {
-    function e(?string $v): string { return htmlspecialchars($v ?? '', ENT_QUOTES, 'UTF-8'); }
-}
-
 class Tienda
 {
     const CAMPOS = ['id_tienda', 'nombre_tienda', 'direcc_tienda', 'ciudad', 'estado', 'pais', 'cod_postal', 'terminos'];

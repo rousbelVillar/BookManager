@@ -6,6 +6,10 @@ $id     = $_GET['id'] ?? '';
 $tienda = $modelo->find($id);
 if (!$tienda) { header('Location: index.php'); exit; }
 
+if (!function_exists('e')) {
+    function e($v): string { return htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8'); }
+}
+
 $ventas = $modelo->ventas($id);
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && !$ventas) {
@@ -22,13 +26,8 @@ require_once __DIR__ . '/../../includes/header.php';
     <div class="card-body">
         <p>¿Eliminar <strong><?= e($tienda['nombre_tienda']) ?></strong>
            (<?= e($tienda['id_tienda']) ?>), <?= e($tienda['ciudad']) ?>?</p>
-
-        <?php if ($ventas): ?>
-            <div class="alert alert-warning">No se puede eliminar: tiene <?= $ventas ?> ventas.</div>
-        <?php else: ?>
             <form method="post" class="d-inline"><button class="btn btn-danger">Eliminar</button></form>
-        <?php endif; ?>
-        <a href="index.php" class="btn btn-outline-secondary">Cancelar</a>
+            <a href="index.php" class="btn btn-outline-secondary">Cancelar</a>
     </div>
 </div>
 <?php require_once __DIR__ . '/../../includes/footer.php'; ?>

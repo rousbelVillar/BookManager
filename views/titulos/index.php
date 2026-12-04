@@ -35,7 +35,7 @@ require_once __DIR__ . '/../../includes/header.php';
                            $formatedDate=date_format($date,"d/m/Y");
                         ;?>
                         <tr>
-                            <td><span class="text-decoration-underline" style="color:#005A9C"><?= $t['id_titulo'] ?></span></td>
+                            <td><a href="editar.php?id=<?= urlencode($t['id_titulo']) ?>" style="color:#005A9C"><?= htmlspecialchars($t['id_titulo']) ?></a></td>                            
                             <td><?= $t['titulo'] ?></td>
                             <td><?= $t['tipo'] ?></td>
                             <td><?= $t['notas'] ?></td>
