@@ -27,6 +27,7 @@ require_once __DIR__ . '/../../includes/header.php';
                         <th>Fecha de publicación</th>
                         <th>Precio</th>
                         <th>Total Ventas</th>
+                        <th> </th>
                     </tr>
                 </thead>
                 <tbody>
@@ -42,6 +43,7 @@ require_once __DIR__ . '/../../includes/header.php';
                             <td><?= $formatedDate?></td>
                             <td><?= $t['precio'] ?></td>
                             <td><?= $t['total_ventas'] ?></td>
+                            <td><a href="eliminar.php?id=<?= urlencode($t['id_titulo']) ?>" style="color:#005A9C">Eliminar</a></td>                            
                         </tr>
                     <?php endforeach; ?>
                 </tbody>

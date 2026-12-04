@@ -41,8 +41,5 @@ $campos = [
     <div class="d-flex gap-2">
         <button class="btn text-white" style="background-color:#005A9C">Guardar</button>
         <a href="index.php" class="btn btn-outline-secondary">Cancelar</a>
-        <?php if ($modo === 'editar'): ?>
-            <a href="eliminar.php?id=<?= urlencode($titulo['id_titulo']) ?>" class="btn btn-outline-danger ms-auto">Eliminar</a>
-        <?php endif; ?>
     </div>
 </form>
